@@ -1,16 +1,14 @@
 # This is my pico-8 workspace. 
 
-It ain't much but it's honestly probably not working either LOL.
-
 # How to clone this repo?
 
-I am using git submodules for the first time. Probably so are you. Here's what I heard you have to do to get the full workspace. Sorry if this is pain, but I am including projects from others here and want to track changes independently.
+I am using git submodules to track project changes independently. Here are the steps to clone this on a new machine (I haven't tried this yet)
 
 ```bash
 git clone --recurse-submodules <carts-repo-url>
 ```
 
-If you wonder how I added submodules well here's the trick:
+To set up this repo this was how I added the submodules.
 
 ```bash
 git remote get-url origin # run this on some repo after you cloned it. copy the url to below command
