@@ -1,7 +1,11 @@
 test("some app code", function(desc, it)
-  desc('pico-8 api', function()
-    it('should pget what it pset', function()
+  desc('pubsub', function()
+    mypubsub = pubsub()
+    mypubsub.on('myevent', function()
       pset(0, 0, 8)
+    end)
+    mypubsub.emit('myevent')
+    it('should invoke on emit', function()
       return pget(0, 0) == 8
     end)
   end)
