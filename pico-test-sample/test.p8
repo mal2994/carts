@@ -2,8 +2,8 @@ pico-8 cartridge // http://www.pico-8.com
 version 42
 __lua__
 function dofile() end
-#include ../pico-test/testrunner.lua
 #include main.lua
+#include ../pico-test/testrunner.lua
 #include testsuite.lua
 __gfx__
 00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
