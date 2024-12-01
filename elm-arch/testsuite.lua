@@ -28,6 +28,11 @@ test("my test suite", function(desc, it)
       return eq(view({}), { p8.print("hello world") })
     end)
   end)
+  desc('others', function ()
+    it('unpack is table', function ()
+      return type(unpack) == "table"
+    end)
+  end)
 end)
 
 -- inspect.value = 1

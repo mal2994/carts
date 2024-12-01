@@ -1,5 +1,22 @@
 ---@diagnostic disable: lowercase-global
 
+--[[ helpers ]]
+---@generic T: any
+---@param orig T
+---@return T
+function deepcopy(orig)
+	local copy
+	if type(orig) == 'table' then
+		copy = {}
+		for orig_key, orig_value in next, orig, nil do
+			copy[deepcopy(orig_key)] = deepcopy(orig_value)
+		end
+	else
+		copy = orig
+	end
+	return copy
+end
+
 --[[ pico 8 api ]]
 function _draw()
 	cls()
@@ -35,6 +52,7 @@ end
 --[[ elm ]]
 
 new = {}
+unpack = {}
 
 -- MODEL
 ---@class (exact) Player
@@ -49,6 +67,10 @@ function new.player(self, x, y, c)
 	t.x = x; t.y = y; t.color = c;
 	---@type Player
 	return t
+end
+
+function unpack.player(p)
+	return { p.x, p.y, p.c }
 end
 
 ---@alias Model {players: Player[]}
@@ -78,23 +100,8 @@ end
 ---@return Html
 function view(model)
 	return {
-		p8.print("hello world")
+		-- p8.print("hello world")
+		-- p8.circ(p8.unpack(initialModel.players[1])) -- how come model doesn't work
+		p8.circ(unpack.player(initialModel.players[1]))
 	}
-end
-
---[[ helpers ]]
----@generic T: any
----@param orig T
----@return T
-function deepcopy(orig)
-	local copy
-	if type(orig) == 'table' then
-		copy = {}
-		for orig_key, orig_value in next, orig, nil do
-			copy[deepcopy(orig_key)] = deepcopy(orig_value)
-		end
-	else
-		copy = orig
-	end
-	return copy
 end
