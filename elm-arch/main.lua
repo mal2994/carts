@@ -58,26 +58,28 @@ unpack = {}
 ---@class (exact) Player
 ---@field x number
 ---@field y number
+---@field radius number
 ---@field color Color
 
 ---@param self Player|{}
 ---@return Player
-function new.player(self, x, y, c)
+function new.player(self, x, y, r, c)
 	local t = deepcopy(self)
-	t.x = x; t.y = y; t.color = c;
+	t.x = x; t.y = y; t.radius = r; t.color = c;
 	---@type Player
 	return t
 end
 
+---@param p Player
 function unpack.player(p)
-	return { p.x, p.y, p.c }
+	return p.x, p.y, p.radius, p.color
 end
 
 ---@alias Model {players: Player[]}
 ---@type Model
 initialModel = {
 	players = {
-		new.player({}, 60, 60, 8)
+		new.player({}, 60, 60, 4, 8)
 	}
 }
 
@@ -100,8 +102,6 @@ end
 ---@return Html
 function view(model)
 	return {
-		-- p8.print("hello world")
-		-- p8.circ(p8.unpack(initialModel.players[1])) -- how come model doesn't work
-		p8.circ(unpack.player(initialModel.players[1]))
+		p8.circ(unpack.player(model.players[1]))
 	}
 end
