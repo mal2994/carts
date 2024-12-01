@@ -24,7 +24,6 @@ function _draw()
 end
 
 function _init()
-	---@type Model
 	model = deepcopy(initialModel)
 end
 
