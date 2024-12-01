@@ -1,4 +1,5 @@
-test("some app code", function(desc, it)
+---@diagnostic disable: lowercase-global
+test("my test suite", function(desc, it)
   desc('pubsub', function()
     mypubsub = pubsub()
     mypubsub.on('myevent', function()
