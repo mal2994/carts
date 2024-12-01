@@ -30,6 +30,5 @@ test("my test suite", function(desc, it)
   end)
 end)
 
--- inspect_val = p8.print("hello")
--- printh("-- inspect output --")
--- printh(inspect(inspect_val))
+-- inspect.value = 1
+inspect.print()
