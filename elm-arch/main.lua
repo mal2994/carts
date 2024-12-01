@@ -36,7 +36,7 @@ end
 ---@field x number
 ---@field y number
 -- -@field flipx boolean
----@alias Model number
+---@alias Model table
 
 -- MSG
 ---@alias MovePlayer ["MOVE_PLAYER", Player]
@@ -55,5 +55,7 @@ end
 ---@param model Model
 ---@return Html
 function view(model)
-	return {}
+	return {
+		p8.print("hello world")
+	}
 end

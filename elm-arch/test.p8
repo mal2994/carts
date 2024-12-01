@@ -4,6 +4,7 @@ __lua__
 function dofile() end
 #include main.lua
 #include ../pico-test/testrunner.lua
+#include ../pico-test/mockp8api.lua
 #include testsuite.lua
 __gfx__
 00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
