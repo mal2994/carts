@@ -1,2 +1,3 @@
-* (2024-11-30 20:54:02) Make emmylua-defs as HtmlFn outputters only in test mode. First try in elm-arch then back propagate to pico-test-sample. ? do i do this
+~~* (2024-11-30 20:54:02) Make emmylua-defs as HtmlFn outputters only in test mode. First try in elm-arch then back propagate to pico-test-sample. ? do i do this~~
 * (2024-11-30 21:12:56) COMMENT() ? for testing...
+* (2024-11-30 23:52:09) isn't using deepcopy a lot going to lead to memory leaks and stuff like that. in _update kernal we should be using prevModel and curModel hopefully that will help.

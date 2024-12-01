@@ -34,13 +34,30 @@ end
 
 --[[ elm ]]
 
+new = {}
+
 -- MODEL
 ---@class (exact) Player
 ---@field x number
 ---@field y number
----@alias Model table
+---@field color Color
+
+---@param self Player|{}
+---@return Player
+function new.player(self, x, y, c)
+	local t = deepcopy(self)
+	t.x = x; t.y = y; t.color = c;
+	---@type Player
+	return t
+end
+
+---@alias Model {players: Player[]}
 ---@type Model
-initialModel = {}
+initialModel = {
+	players = {
+		new.player({}, 60, 60, 8)
+	}
+}
 
 -- MSG
 ---@alias MovePlayer ["MOVE_PLAYER", Player]
@@ -55,6 +72,7 @@ function update(model, message)
 	return model
 end
 
+-- VIEW()
 ---@alias Html table
 ---@param model Model
 ---@return Html
@@ -65,6 +83,9 @@ function view(model)
 end
 
 --[[ helpers ]]
+---@generic T: any
+---@param orig T
+---@return T
 function deepcopy(orig)
 	local copy
 	if type(orig) == 'table' then
