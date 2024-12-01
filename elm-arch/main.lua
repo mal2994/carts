@@ -32,19 +32,28 @@ end
 --[[ elm ]]
 
 -- MODEL
----@alias Model integer
+---@class (exact) Player
+---@field x number
+---@field y number
+-- -@field flipx boolean
+---@alias Model number
 
 -- MSG
----@alias MovePlayer ["MOVE_PLAYER", integer, integer]
+---@alias MovePlayer ["MOVE_PLAYER", Player]
 ---@alias ResetGame ["RESET_GAME"]
 ---@alias Msg MovePlayer | ResetGame
 
 -- UPDATE()
----@param state Model
+---@param model Model
 ---@param message Msg
 ---@return Model
-function update(state, message)
-	return state
+function update(model, message)
+	return model
 end
 
-function view() end
+---@alias Html table
+---@param model Model
+---@return Html
+function view(model)
+	return {}
+end
