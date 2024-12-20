@@ -7,3 +7,6 @@
 [submodule "resize-spritesheet"]
 	path = resize-spritesheet
 	url = ./resize-spritesheet
+[submodule "flux"]
+	path = flux
+	url = https://github.com/rxi/flux.git
