@@ -4,3 +4,6 @@
 [submodule "pico8-emmylua-definitions"]
 	path = pico8-emmylua-definitions
 	url = https://github.com/peabnuts123/pico8-emmylua-definitions.git
+[submodule "resize-spritesheet"]
+	path = resize-spritesheet
+	url = ./resize-spritesheet
