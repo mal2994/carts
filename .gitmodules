@@ -5,11 +5,11 @@
 	path = pico8-emmylua-definitions
 	url = https://github.com/peabnuts123/pico8-emmylua-definitions.git
 [submodule "resize-spritesheet"]
-	path = resize-spritesheet
+	path = rob-resizespritesheet
 	url = ./resize-spritesheet
 [submodule "flux"]
-	path = flux
+	path = rxi-flux
 	url = https://github.com/rxi/flux.git
 [submodule "tick"]
-	path = tick
+	path = rxi-tick
 	url = ./tick/
