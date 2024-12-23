@@ -10,3 +10,6 @@
 [submodule "flux"]
 	path = flux
 	url = https://github.com/rxi/flux.git
+[submodule "tick"]
+	path = tick
+	url = ./tick/
