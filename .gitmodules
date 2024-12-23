@@ -13,3 +13,6 @@
 [submodule "tick"]
 	path = rxi-tick
 	url = ./tick/
+[submodule "roro-starlit"]
+	path = roro-starlit
+	url = ./roro-starlit/
