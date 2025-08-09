@@ -1,9 +1,3 @@
-[submodule "pico-test"]
-	path = pico-test
-	url = https://github.com/mal2994/pico-test.git
-[submodule "pico8-emmylua-definitions"]
-	path = pico8-emmylua-definitions
-	url = https://github.com/peabnuts123/pico8-emmylua-definitions.git
 [submodule "resize-spritesheet"]
 	path = rob-resizespritesheet
 	url = ./resize-spritesheet
